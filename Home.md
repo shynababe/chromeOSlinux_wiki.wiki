@@ -1,4 +1,4 @@
-## Welcome to the chromeOSlinux_wiki wiki!
+## Welcome to the chromeOSLinux_wiki wiki!
 
 ```bash
 |-- Accessories
